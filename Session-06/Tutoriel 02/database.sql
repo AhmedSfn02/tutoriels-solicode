@@ -49,3 +49,4 @@ CREATE TABLE IF NOT EXISTS articles (
         REFERENCES auteurs(id)
         ON DELETE CASCADE
 );
+ 
